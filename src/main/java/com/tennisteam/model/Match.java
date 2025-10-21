@@ -12,6 +12,28 @@ public class Match {
     private String scoreB;
 
     public Match(LocalDate date, String teamA, String teamB, String playerA, String playerB, String scoreA, String scoreB) {
+        if (date == null) {
+            throw new IllegalArgumentException();
+        }
+        if (teamA == null || teamA.isEmpty()) {
+            throw new IllegalArgumentException();
+        }
+        if (teamB == null || teamB.isEmpty()) {
+            throw new IllegalArgumentException();
+        }
+        if (playerA == null || playerA.isEmpty()) {
+            throw new IllegalArgumentException();
+        }
+        if (playerB == null || playerB.isEmpty()) {
+            throw new IllegalArgumentException();
+        }
+        if (scoreA == null) {
+            throw new IllegalArgumentException();
+        }
+        if (scoreB == null) {
+            throw new IllegalArgumentException();
+        }
+
         this.date = date;
         this.teamA = teamA;
         this.teamB = teamB;

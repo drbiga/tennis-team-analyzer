@@ -14,6 +14,14 @@ public class StatsCalculator {
             String winner = setsWonA > setsWonB ? m.getTeamA() : m.getTeamB();
             wins.put(winner, wins.getOrDefault(winner, 0) + 1);
         }
+        String teamA = matches.get(0).getTeamA();
+        String teamB = matches.get(0).getTeamB();
+        if (!wins.containsKey(teamA)) {
+            wins.put(teamA, 0);
+        }
+        if (!wins.containsKey(teamB)) {
+            wins.put(teamB, 0);
+        }
         return wins;
     }
 
